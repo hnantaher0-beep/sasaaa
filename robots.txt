@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://sasaaa-lren.vercel.app/sitemap.xml
